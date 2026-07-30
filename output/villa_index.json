@@ -1,0 +1,180 @@
+[
+  {
+    "image_id": "_home_yusuf_Software_villa-images_Aven_2_Villa_DJI_0873",
+    "description": "Aerial view of a rectangular blue tiled swimming pool with two orange umbrellas shading sun loungers, a blue ping pong table on the patio, a small green lawn with a red and green children's slide, and terracotta roof tiles on adjacent structures.",
+    "villa_guess": "Aven 2 Villa",
+    "room": "Pool",
+    "scene_type": "aerial",
+    "camera_angle": "top_down",
+    "time_of_day": "midday",
+    "weather": "sunny",
+    "lighting": "natural_bright",
+    "contains": [
+      "swimming pool",
+      "orange umbrellas",
+      "sun loungers",
+      "ping pong table",
+      "children's slide",
+      "terracotta roof tiles",
+      "patio",
+      "green lawn"
+    ],
+    "architectural_style": "modern",
+    "dominant_colors": [
+      "#0057A3",
+      "#F15A24",
+      "#A0522D",
+      "#7BB661"
+    ],
+    "mood": [
+      "energetic",
+      "inviting"
+    ],
+    "marketing_tags": [
+      "private pool",
+      "family friendly",
+      "outdoor activities",
+      "modern design",
+      "sun loungers",
+      "children's play area",
+      "ping pong table",
+      "sunny weather",
+      "spacious patio"
+    ],
+    "guest_type": [
+      "family",
+      "friends_group",
+      "luxury_seeker"
+    ],
+    "quality_score": 8.5,
+    "social_media_score": 8.7,
+    "duplicate_probability": 0.2,
+    "file_path": "/home/yusuf/Software/villa-images/Aven 2 Villa/DJI_0873.jpg",
+    "file_name": "DJI_0873.jpg",
+    "folder_name": "Aven 2 Villa",
+    "file_size_bytes": 20431409,
+    "width": 5464,
+    "height": 3640,
+    "format": "JPEG",
+    "orientation": "landscape",
+    "analyzed_at": "2026-07-11T16:18:15.443761",
+    "provider": "openai",
+    "model": "gpt-4.1-mini"
+  },
+  {
+    "image_id": "_home_yusuf_Software_villa-images_Aven_2_Villa_DJI_0875",
+    "description": "Aerial top-down view of a modern villa with a rectangular blue swimming pool, two orange umbrellas, a ping pong table, and a small playground slide on a grassy area. The villa has a flat concrete roof and terracotta roof tiles on adjacent structures.",
+    "villa_guess": "Aven 2 Villa",
+    "room": "Exterior",
+    "scene_type": "aerial",
+    "camera_angle": "aerial",
+    "time_of_day": "midday",
+    "weather": "sunny",
+    "lighting": "natural_bright",
+    "contains": [
+      "rectangular swimming pool",
+      "two orange umbrellas",
+      "ping pong table",
+      "playground slide",
+      "grass lawn",
+      "terracotta roof tiles"
+    ],
+    "architectural_style": "modern",
+    "dominant_colors": [
+      "#2A5CAA",
+      "#F15A24",
+      "#D3D3D3",
+      "#7C4A1E"
+    ],
+    "mood": [
+      "peaceful",
+      "airy"
+    ],
+    "marketing_tags": [
+      "private pool",
+      "family friendly",
+      "outdoor activities",
+      "modern design",
+      "sun umbrellas",
+      "play area",
+      "spacious terrace"
+    ],
+    "guest_type": [
+      "family",
+      "friends_group"
+    ],
+    "quality_score": 8.5,
+    "social_media_score": 8.7,
+    "duplicate_probability": 0.2,
+    "file_path": "/home/yusuf/Software/villa-images/Aven 2 Villa/DJI_0875.jpg",
+    "file_name": "DJI_0875.jpg",
+    "folder_name": "Aven 2 Villa",
+    "file_size_bytes": 23661732,
+    "width": 5464,
+    "height": 3640,
+    "format": "JPEG",
+    "orientation": "landscape",
+    "analyzed_at": "2026-07-11T16:18:22.619504",
+    "provider": "openai",
+    "model": "gpt-4.1-mini"
+  },
+  {
+    "image_id": "_home_yusuf_Software_villa-images_Aven_2_Villa_DJI_0876",
+    "description": "Aerial view of a modern villa with a rectangular blue swimming pool surrounded by a concrete deck, two orange umbrellas with sun loungers underneath, a small green lawn area with a children's slide, and adjacent terracotta-tiled roofs of neighboring buildings.",
+    "villa_guess": "Aven 2 Villa",
+    "room": "Exterior",
+    "scene_type": "aerial",
+    "camera_angle": "top_down",
+    "time_of_day": "midday",
+    "weather": "sunny",
+    "lighting": "natural_bright",
+    "contains": [
+      "rectangular swimming pool",
+      "orange umbrellas",
+      "sun loungers",
+      "children's slide",
+      "concrete deck",
+      "green lawn",
+      "terracotta roof"
+    ],
+    "architectural_style": "modern",
+    "dominant_colors": [
+      "#0074D9",
+      "#F15A29",
+      "#FFFFFF",
+      "#7C6A4F"
+    ],
+    "mood": [
+      "peaceful",
+      "airy"
+    ],
+    "marketing_tags": [
+      "private pool",
+      "family friendly",
+      "modern design",
+      "outdoor relaxation",
+      "child friendly",
+      "sun loungers",
+      "terrace",
+      "garden area"
+    ],
+    "guest_type": [
+      "family",
+      "couples"
+    ],
+    "quality_score": 8.5,
+    "social_media_score": 7.5,
+    "duplicate_probability": 0.2,
+    "file_path": "/home/yusuf/Software/villa-images/Aven 2 Villa/DJI_0876.jpg",
+    "file_name": "DJI_0876.jpg",
+    "folder_name": "Aven 2 Villa",
+    "file_size_bytes": 22801697,
+    "width": 5464,
+    "height": 3640,
+    "format": "JPEG",
+    "orientation": "landscape",
+    "analyzed_at": "2026-07-11T16:18:28.485651",
+    "provider": "openai",
+    "model": "gpt-4.1-mini"
+  }
+]
